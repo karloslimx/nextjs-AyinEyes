@@ -1,6 +1,6 @@
+
 {
   "compilerOptions": {
-    "baseUrl": ".",
     "target": "ES2017",
     "lib": ["dom", "dom.iterable", "esnext"],
     "allowJs": true,
@@ -21,13 +21,19 @@
     ],
     "paths": {
       "@/*": ["./src/*"],
-      "three/examples/*": ["node_modules/three/examples/*"]
-    }
+      "three/examples/*": ["./node_modules/three/examples/*"]
+    },
+    "typeRoots": [
+      "./node_modules/@types"
+    ]
   },
-  "typeRoots": [
-      "./node_modules/@types",
-      "./node_modules/three/examples/jsm"
-    ],
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
-  "exclude": ["node_modules"]
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
 }

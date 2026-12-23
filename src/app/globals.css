@@ -1,3 +1,102 @@
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bone: oklch(90% 0.02 80);
+  --blood: oklch(52% 0.22 25);
+}
+
+body {
+  background: #000;
+  color: var(--bone);
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--blood);
+}
+
+.stage {
+  position: fixed;
+  inset: 0;
+  width: 100vw !important;
+  height: 100lvh !important;
+  z-index: 0;
+}
+
+.chapter {
+  position: relative;
+  z-index: 1;
+  min-height: 140svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: max(1.25rem, env(safe-area-inset-bottom)) 1.25rem;
+
+  &:first-of-type {
+    min-height: 100svh;
+    justify-content: space-between;
+  }
+
+  &.end {
+    justify-content: flex-end;
+    min-height: 100svh;
+    gap: 30svh;
+  }
+
+  & p {
+    font-family: ui-serif, Georgia, serif;
+    font-style: italic;
+  }
+}
+
+.title,
+.verse {
+  font-weight: 900;
+  text-wrap: balance;
+  mix-blend-mode: difference;
+}
+
+.title {
+  font-size: clamp(5rem, 27vw, 18rem);
+  line-height: 0.75;
+  letter-spacing: -0.08em;
+
+  & span {
+    display: block;
+    text-align: right;
+    color: transparent;
+    -webkit-text-stroke: 1px var(--bone);
+  }
+}
+
+.verse {
+  font-size: clamp(3rem, 13vw, 10rem);
+  line-height: 0.85;
+  max-width: 9ch;
+
+  &.right {
+    align-self: flex-end;
+    text-align: right;
+  }
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.8rem;
+
+  & a {
+    text-underline-offset: 0.3em;
+    text-decoration: underline var(--blood);
+  }
+
+  & a:focus-visible {
+    outline: 2px solid var(--blood);
+  }
+}
