@@ -22,7 +22,10 @@
     "paths": {
       "@/*": ["./src/*"],
       "three/examples/*": ["./node_modules/three/examples/*"]
-    }
+    },
+    "typeRoots": [
+      "./node_modules/@types"
+    ]
   },
   "include": [
     "next-env.d.ts",
@@ -30,5 +33,7 @@
     "**/*.tsx",
     ".next/types/**/*.ts"
   ],
-  "exclude": ["node_modules"]
+  "exclude": [
+    "node_modules"
+  ]
 }

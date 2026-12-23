@@ -1,6 +1,7 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+<<<<<<< HEAD
 
 :root { color-scheme: dark; --bone: oklch(90% 0.02 80); --blood: oklch(52% 0.22 25); }
 body { background: #000; color: var(--bone); overflow-x: clip; }
@@ -29,3 +30,5 @@ footer {
   & a { text-underline-offset: 0.3em; text-decoration: underline var(--blood); }
   & a:focus-visible { outline: 2px solid var(--blood); }
 }
+=======
+>>>>>>> origin/main
